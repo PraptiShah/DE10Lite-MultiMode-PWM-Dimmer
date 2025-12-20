@@ -132,22 +132,19 @@ Program using **USB-Blaster II**.
 ```text
 DE10Lite-MultiMode-PWM-Dimmer/
 │
-├── rtl_verilog/
+├── DE10Lite_MultiMode_PWM_Dimmer
 │   ├── pwm_core.v           # PWM engine
 │   ├── clkdiv_tick.v        # Clock divider (PWM + slow tick)
 │   ├── fade_gen.v           # Breathing LED generator
 │   ├── lfsr_random.v        # Random duty generator
-│
-├── rtl_vhdl/
 │   ├── sevenseg.vhd         # Seven-seg driver (active-low)
 │   ├── mode_ctrl.vhd        # Selects manual/fade/random duty
 │   ├── top_de10lite.vhd     # Top integration (VHDL top level)
-│
-├── sim/
 │   ├── tb_top_de10lite.v    # Full-system Verilog testbench
 │
 ├── doc/
 │   ├── block_diagram.png    # Project block diagram
+|   ├── board_output.png
 │   └── timing_waveforms.png
 │
 ├── README.md                
